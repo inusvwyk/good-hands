@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,14 +9,14 @@
   <!-- Primary Meta -->
   <title>Mobile Mechanic Cape Town | GoodHands — We Come To You</title>
   <meta name="description" content="Mobile mechanic in Cape Town from R450. We come to your home or office. Serving Southern Suburbs, Fish Hoek, Noordhoek, Kommetjie & more. Book online or call now." />
-  <link rel="canonical" href="https://goodhands.co.za/" />
+  <link rel="canonical" href="https://www.goodhands.co.za/" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Mobile Mechanic Cape Town | GoodHands — We Come To You" />
   <meta property="og:description" content="Car repair & servicing at your door from R450. No towing, no workshop. We come to you — Cape Town Southern Suburbs & Peninsula." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://goodhands.co.za/" />
-  <meta property="og:image" content="https://goodhands.co.za/og-image.svg" />
+  <meta property="og:url" content="https://www.goodhands.co.za/" />
+  <meta property="og:image" content="https://www.goodhands.co.za/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="GoodHands Mobile Mechanics" />
@@ -26,7 +26,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Mobile Mechanic Cape Town | GoodHands — We Come To You" />
   <meta name="twitter:description" content="Car repair & servicing at your door from R450. No towing, no workshop. Cape Town Southern Suburbs & Peninsula." />
-  <meta name="twitter:image" content="https://goodhands.co.za/og-image.svg" />
+  <meta name="twitter:image" content="https://www.goodhands.co.za/og-image.png" />
 
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -51,31 +51,81 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-  <!-- Schema: AutoRepair -->
+  <!-- Schema: business, website, FAQ -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "AutoRepair",
-    "name": "GoodHands Mobile Mechanics",
-    "telephone": "+27742668491",
-    "url": "https://goodhands.co.za",
-    "image": "https://goodhands.co.za/og-image.jpg",
-    "priceRange": "R450+",
-    "openingHours": "Mo-Sa 07:00-18:00",
-    "areaServed": ["Cape Town","Southern Suburbs","Fish Hoek","Noordhoek","Kommetjie","Muizenberg"],
-    "description": "Mobile mechanic services in Cape Town. We come to your home or office.",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.3",
-      "reviewCount": "6"
-    },
-    "sameAs": ["https://share.google/lirE2HXaYE84cijlR"],
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Cape Town",
-      "addressRegion": "Western Cape",
-      "addressCountry": "ZA"
-    }
+    "@graph": [
+      {
+        "@type": "AutoRepair",
+        "@id": "https://www.goodhands.co.za/#business",
+        "name": "GoodHands Mobile Mechanics",
+        "alternateName": "GoodHands",
+        "description": "Mobile mechanic service in Cape Town's Southern Suburbs and Southern Peninsula. Qualified mechanics do battery replacements, brake repairs, car services, oil changes, diagnostics and breakdown callouts at the customer's home or office.",
+        "url": "https://www.goodhands.co.za/",
+        "telephone": "+27742668491",
+        "image": "https://www.goodhands.co.za/og-image.png",
+        "logo": "https://www.goodhands.co.za/favicon.svg",
+        "priceRange": "Callouts from R450",
+        "currenciesAccepted": "ZAR",
+        "openingHoursSpecification": [{
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+          "opens": "07:00",
+          "closes": "18:00"
+        }],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Cape Town",
+          "addressRegion": "Western Cape",
+          "addressCountry": "ZA"
+        },
+        "areaServed": [
+          {"@type": "Place", "name": "Fish Hoek, Cape Town", "url": "https://www.goodhands.co.za/areas/fish-hoek"},
+          {"@type": "Place", "name": "Noordhoek, Cape Town", "url": "https://www.goodhands.co.za/areas/noordhoek"},
+          {"@type": "Place", "name": "Kommetjie, Cape Town", "url": "https://www.goodhands.co.za/areas/kommetjie"},
+          {"@type": "Place", "name": "Muizenberg, Cape Town", "url": "https://www.goodhands.co.za/areas/muizenberg"},
+          {"@type": "Place", "name": "Simon's Town, Cape Town", "url": "https://www.goodhands.co.za/areas/simons-town"},
+          {"@type": "Place", "name": "Southern Suburbs, Cape Town", "url": "https://www.goodhands.co.za/areas/southern-suburbs"},
+          "Glencairn", "Sun Valley", "Tokai", "Constantia", "Wynberg", "Claremont", "Kenilworth", "Rondebosch", "Observatory", "Retreat", "Steenberg"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Mobile mechanic services",
+          "itemListElement": [
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile battery replacement", "url": "https://www.goodhands.co.za/services/battery-replacement"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile brake repair", "url": "https://www.goodhands.co.za/services/brake-repair"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile car diagnostics", "url": "https://www.goodhands.co.za/services/car-diagnostics"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile car service and oil change", "url": "https://www.goodhands.co.za/services/car-service"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Breakdown assistance", "url": "https://www.goodhands.co.za/services/breakdown-assistance"}}
+          ]
+        },
+        "sameAs": ["https://share.google/lirE2HXaYE84cijlR"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.goodhands.co.za/#website",
+        "url": "https://www.goodhands.co.za/",
+        "name": "GoodHands Mobile Mechanics",
+        "publisher": {"@id": "https://www.goodhands.co.za/#business"},
+        "inLanguage": "en-ZA"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.goodhands.co.za/#faq",
+        "dateModified": "2026-12-01",
+        "mainEntity": [
+          {"@type": "Question", "name": "How much does a callout cost?", "acceptedAnswer": {"@type": "Answer", "text": "Callouts start from R450, which covers the mechanic coming to you and a basic assessment. The quote for parts and labour is confirmed via WhatsApp before any work begins, so there are no surprises."}},
+          {"@type": "Question", "name": "Which areas do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "We cover Cape Town's Southern Peninsula and Southern Suburbs: Fish Hoek, Noordhoek, Kommetjie, Muizenberg, Simon's Town, Glencairn, Sun Valley, Tokai, Constantia, Wynberg, Claremont, Kenilworth, Rondebosch, Observatory, Retreat and Steenberg. If your area isn't listed, WhatsApp us and ask."}},
+          {"@type": "Question", "name": "How do I book a mobile mechanic?", "acceptedAnswer": {"@type": "Answer", "text": "WhatsApp us on 074 266 8491, or fill in the quote form on this page with your name, area, car and the problem. We confirm the price and the earliest available slot on WhatsApp, usually within 30 minutes."}},
+          {"@type": "Question", "name": "Is a mobile mechanic cheaper than a workshop?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Dealership labour in South Africa typically costs R700 to R1,200 an hour, and independent workshops R350 to R600. A mobile mechanic also saves you a tow, which can cost R500 to R1,500 within Cape Town, and the time spent dropping off and collecting your car."}},
+          {"@type": "Question", "name": "What if you can't fix it on site?", "acceptedAnswer": {"@type": "Answer", "text": "We'll give you an honest diagnosis and let you know your options. Most common jobs, such as batteries, brakes, oil changes and diagnostics, are done on the spot. For major engine work we'll tell you upfront."}},
+          {"@type": "Question", "name": "Do you carry parts with you?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We stock the most common parts (batteries, filters, brake pads, belts). For less common parts we can usually source and deliver them the same day or the next morning."}},
+          {"@type": "Question", "name": "How quickly can you come out?", "acceptedAnswer": {"@type": "Answer", "text": "We aim for same-day bookings Monday to Saturday, 7am to 6pm. WhatsApp us and we'll confirm the earliest available slot, often within a few hours."}},
+          {"@type": "Question", "name": "Are your mechanics qualified?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All GoodHands mechanics are trade-tested and vetted before joining our team. We don't send apprentices to do a qualified mechanic's job."}}
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -87,17 +137,17 @@
   <!-- ── HEADER ─────────────────────────────────────────────── -->
   <header class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
     <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between gap-4">
-      <div class="flex items-center gap-3">
-        <div class="w-8 h-8 rounded-lg bg-green-600 flex items-center justify-center flex-shrink-0">
+      <a href="/" class="flex items-center gap-3 no-underline">
+        <span class="w-8 h-8 rounded-lg bg-green-600 flex items-center justify-center flex-shrink-0">
           <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
           </svg>
-        </div>
-        <div>
+        </span>
+        <span>
           <span class="font-extrabold text-gray-900 text-lg leading-none">GoodHands</span>
           <span class="hidden sm:inline text-gray-500 font-medium text-base"> Mobile Mechanics</span>
-        </div>
-      </div>
+        </span>
+      </a>
       <a href="https://wa.me/27742668491" target="_blank" rel="noopener noreferrer" data-gtm="call-header"
          class="btn bg-green-600 hover:bg-green-700 text-white px-5 py-2.5 text-sm shadow-sm">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -253,8 +303,17 @@
     </div>
   </div>
 
+  <!-- ── WHAT WE DO (answer block) ────────────────────────────── -->
+  <section class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-5">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-5">What is GoodHands Mobile Mechanics?</h2>
+      <p class="text-gray-700 leading-relaxed mb-4">GoodHands is a mobile mechanic service in Cape Town's Southern Suburbs and Southern Peninsula. Instead of taking your car to a workshop, a qualified mechanic comes to your home, office or wherever the car is parked, and does the work on-site. We handle battery replacements, brake repairs, car services and oil changes, diagnostics and breakdowns, Monday to Saturday from 7am to 6pm. Callouts start from R450, and the price for parts and labour is confirmed on WhatsApp before any work begins.</p>
+      <p class="text-gray-700 leading-relaxed">We're especially useful on the Southern Peninsula (Fish Hoek, Noordhoek, Kommetjie and Simon's Town), where getting to a workshop and back can take a long round trip.</p>
+    </div>
+  </section>
+
   <!-- ── SERVICES ───────────────────────────────────────────── -->
-  <section class="py-20 bg-gray-50">
+  <section id="services" class="py-20 bg-gray-50 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-5">
       <div class="text-center mb-12">
         <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3">What Can We Fix — At Your Door?</h2>
@@ -262,53 +321,59 @@
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md transition-shadow">
+        <a href="/services/battery-replacement" class="block bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md hover:border-green-600 transition">
           <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center mb-4">
             <svg class="w-6 h-6 text-green-700" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Battery Replacement</h3>
           <p class="text-gray-500 text-sm">Dead battery? We'll come to you and replace it on the spot — no tow truck needed.</p>
-        </div>
+          <span class="inline-block mt-3 text-green-700 text-sm font-semibold">More about battery replacement →</span>
+        </a>
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md transition-shadow">
+        <a href="/services/car-service" class="block bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md hover:border-green-600 transition">
           <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center mb-4">
             <svg class="w-6 h-6 text-green-700" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Oil &amp; Filter Service</h3>
           <p class="text-gray-500 text-sm">Full oil change and filter replacement completed at your home or office.</p>
-        </div>
+          <span class="inline-block mt-3 text-green-700 text-sm font-semibold">More about oil &amp; filter service →</span>
+        </a>
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md transition-shadow">
+        <a href="/services/brake-repair" class="block bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md hover:border-green-600 transition">
           <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center mb-4">
             <svg class="w-6 h-6 text-green-700" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Brake Repair</h3>
           <p class="text-gray-500 text-sm">Brake pads, discs and callipers replaced wherever your car is parked.</p>
-        </div>
+          <span class="inline-block mt-3 text-green-700 text-sm font-semibold">More about brake repair →</span>
+        </a>
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md transition-shadow">
+        <a href="/services/car-diagnostics" class="block bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md hover:border-green-600 transition">
           <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center mb-4">
             <svg class="w-6 h-6 text-green-700" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Diagnostics</h3>
           <p class="text-gray-500 text-sm">Check engine light on? We run a full diagnostic scan on-site and explain the results.</p>
-        </div>
+          <span class="inline-block mt-3 text-green-700 text-sm font-semibold">More about diagnostics →</span>
+        </a>
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md transition-shadow">
+        <a href="/services/car-service" class="block bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md hover:border-green-600 transition">
           <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center mb-4">
             <svg class="w-6 h-6 text-green-700" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Full Car Service</h3>
           <p class="text-gray-500 text-sm">Minor and major services completed at your location. Workshop quality, doorstep convenience.</p>
-        </div>
+          <span class="inline-block mt-3 text-green-700 text-sm font-semibold">More about full car service →</span>
+        </a>
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md transition-shadow">
+        <a href="/services/breakdown-assistance" class="block bg-white border border-gray-100 rounded-2xl p-6 hover:shadow-md hover:border-green-600 transition">
           <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center mb-4">
             <svg class="w-6 h-6 text-green-700" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
           </div>
           <h3 class="font-bold text-lg mb-2">Breakdown Assistance</h3>
           <p class="text-gray-500 text-sm">Car won't start? We come to you fast — no tow truck, no waiting at a workshop.</p>
-        </div>
+          <span class="inline-block mt-3 text-green-700 text-sm font-semibold">More about breakdown assistance →</span>
+        </a>
 
       </div>
     </div>
@@ -431,29 +496,29 @@
   </section>
 
   <!-- ── AREAS ─────────────────────────────────────────────── -->
-  <section class="py-20 bg-white">
+  <section id="areas" class="py-20 bg-white scroll-mt-20">
     <div class="max-w-6xl mx-auto px-5">
       <div class="text-center mb-8">
         <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3">Which Areas Do We Cover?</h2>
         <p class="text-gray-500 max-w-lg mx-auto">We serve the Cape Town Southern Suburbs and Peninsula. Not sure if we cover your area? <a href="https://wa.me/27742668491" target="_blank" rel="noopener noreferrer" data-gtm="call-areas" class="text-green-600 font-semibold hover:underline">Give us a call.</a></p>
       </div>
       <div class="flex flex-wrap gap-3 justify-center">
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Fish Hoek</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Noordhoek</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Kommetjie</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Muizenberg</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Tokai</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Constantia</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Wynberg</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Claremont</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Kenilworth</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Rondebosch</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Observatory</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Simon's Town</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Glencairn</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Sun Valley</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Retreat</span>
-        <span class="bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Steenberg</span>
+        <a href="/areas/fish-hoek" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Fish Hoek</a>
+        <a href="/areas/noordhoek" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Noordhoek</a>
+        <a href="/areas/kommetjie" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Kommetjie</a>
+        <a href="/areas/muizenberg" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Muizenberg</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Tokai</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Constantia</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Wynberg</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Claremont</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Kenilworth</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Rondebosch</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Observatory</a>
+        <a href="/areas/simons-town" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Simon's Town</a>
+        <a href="/areas/simons-town" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Glencairn</a>
+        <a href="/areas/fish-hoek" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Sun Valley</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Retreat</a>
+        <a href="/areas/southern-suburbs" class="bg-gray-50 border border-gray-200 hover:border-green-600 hover:text-green-700 rounded-full px-4 py-2 text-sm font-medium text-gray-700">Steenberg</a>
       </div>
     </div>
   </section>
@@ -462,51 +527,76 @@
   <section class="py-20 bg-gray-50">
     <div class="max-w-3xl mx-auto px-5">
       <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3">Common Questions</h2>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3">Mobile Mechanic FAQs</h2>
       </div>
       <div class="space-y-4">
 
         <details class="bg-white border border-gray-100 rounded-2xl p-6 group">
           <summary class="font-semibold text-gray-900 cursor-pointer list-none flex items-center justify-between gap-4">
             How much does a callout cost?
-            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <p class="text-gray-500 text-sm mt-4 leading-relaxed">Callouts start from R450, which covers the mechanic coming to you and a basic assessment. The quote for parts and labour is confirmed via WhatsApp before any work begins — no surprises.</p>
+          <p class="text-gray-600 text-sm mt-4 leading-relaxed">Callouts start from R450, which covers the mechanic coming to you and a basic assessment. The quote for parts and labour is confirmed via WhatsApp before any work begins, so there are no surprises.</p>
+        </details>
+
+        <details class="bg-white border border-gray-100 rounded-2xl p-6 group">
+          <summary class="font-semibold text-gray-900 cursor-pointer list-none flex items-center justify-between gap-4">
+            Which areas do you cover?
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="text-gray-600 text-sm mt-4 leading-relaxed">We cover Cape Town's Southern Peninsula and Southern Suburbs: Fish Hoek, Noordhoek, Kommetjie, Muizenberg, Simon's Town, Glencairn, Sun Valley, Tokai, Constantia, Wynberg, Claremont, Kenilworth, Rondebosch, Observatory, Retreat and Steenberg. If your area isn't listed, WhatsApp us and ask.</p>
+        </details>
+
+        <details class="bg-white border border-gray-100 rounded-2xl p-6 group">
+          <summary class="font-semibold text-gray-900 cursor-pointer list-none flex items-center justify-between gap-4">
+            How do I book a mobile mechanic?
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="text-gray-600 text-sm mt-4 leading-relaxed">WhatsApp us on 074 266 8491, or fill in the quote form on this page with your name, area, car and the problem. We confirm the price and the earliest available slot on WhatsApp, usually within 30 minutes.</p>
+        </details>
+
+        <details class="bg-white border border-gray-100 rounded-2xl p-6 group">
+          <summary class="font-semibold text-gray-900 cursor-pointer list-none flex items-center justify-between gap-4">
+            Is a mobile mechanic cheaper than a workshop?
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="text-gray-600 text-sm mt-4 leading-relaxed">Often, yes. Dealership labour in South Africa typically costs R700 to R1,200 an hour, and independent workshops R350 to R600. A mobile mechanic also saves you a tow, which can cost R500 to R1,500 within Cape Town, and the time spent dropping off and collecting your car.</p>
         </details>
 
         <details class="bg-white border border-gray-100 rounded-2xl p-6 group">
           <summary class="font-semibold text-gray-900 cursor-pointer list-none flex items-center justify-between gap-4">
             What if you can't fix it on site?
-            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <p class="text-gray-500 text-sm mt-4 leading-relaxed">We'll give you an honest diagnosis and let you know your options. Most common jobs — batteries, brakes, oil changes, diagnostics — are done on the spot. For major engine work we'll tell you upfront.</p>
+          <p class="text-gray-600 text-sm mt-4 leading-relaxed">We'll give you an honest diagnosis and let you know your options. Most common jobs, such as batteries, brakes, oil changes and diagnostics, are done on the spot. For major engine work we'll tell you upfront.</p>
         </details>
 
         <details class="bg-white border border-gray-100 rounded-2xl p-6 group">
           <summary class="font-semibold text-gray-900 cursor-pointer list-none flex items-center justify-between gap-4">
             Do you carry parts with you?
-            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <p class="text-gray-500 text-sm mt-4 leading-relaxed">Yes — we stock the most common parts (batteries, filters, brake pads, belts). For less common parts we can usually source and deliver same day or next morning.</p>
+          <p class="text-gray-600 text-sm mt-4 leading-relaxed">Yes. We stock the most common parts (batteries, filters, brake pads, belts). For less common parts we can usually source and deliver them the same day or the next morning.</p>
         </details>
 
         <details class="bg-white border border-gray-100 rounded-2xl p-6 group">
           <summary class="font-semibold text-gray-900 cursor-pointer list-none flex items-center justify-between gap-4">
             How quickly can you come out?
-            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <p class="text-gray-500 text-sm mt-4 leading-relaxed">We aim for same-day bookings Monday to Saturday, 7am – 6pm. WhatsApp us now and we'll confirm the earliest available slot, often within a few hours.</p>
+          <p class="text-gray-600 text-sm mt-4 leading-relaxed">We aim for same-day bookings Monday to Saturday, 7am to 6pm. WhatsApp us and we'll confirm the earliest available slot, often within a few hours.</p>
         </details>
 
         <details class="bg-white border border-gray-100 rounded-2xl p-6 group">
           <summary class="font-semibold text-gray-900 cursor-pointer list-none flex items-center justify-between gap-4">
             Are your mechanics qualified?
-            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg class="w-5 h-5 text-gray-400 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <p class="text-gray-500 text-sm mt-4 leading-relaxed">Yes. All GoodHands mechanics are trade-tested and vetted before joining our team. We don't send apprentices to do a qualified mechanic's job.</p>
+          <p class="text-gray-600 text-sm mt-4 leading-relaxed">Yes. All GoodHands mechanics are trade-tested and vetted before joining our team. We don't send apprentices to do a qualified mechanic's job.</p>
         </details>
 
       </div>
+      <p class="text-center text-xs text-gray-400 mt-8">Last updated: December 2026</p>
     </div>
   </section>
 
@@ -535,7 +625,7 @@
   <!-- ── FOOTER ─────────────────────────────────────────────── -->
   <footer class="bg-slate-900 text-slate-400 pt-12 pb-0">
     <div class="max-w-6xl mx-auto px-5 pb-12">
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         <div>
           <div class="flex items-center gap-2 mb-4">
             <div class="w-7 h-7 rounded-md bg-green-600 flex items-center justify-center flex-shrink-0">
@@ -549,18 +639,35 @@
           <a href="https://wa.me/27742668491" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 text-green-400 font-semibold hover:text-green-300">074 266 8491</a>
         </div>
         <div>
-          <h4 class="text-white font-semibold mb-4">Hours</h4>
-          <p class="text-sm">Monday – Saturday<br />7:00 AM – 6:00 PM</p>
-          <p class="text-sm mt-2 text-slate-500">Sunday: Closed</p>
+          <p class="text-white font-semibold mb-4">Services</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/services/battery-replacement" class="hover:text-white">Battery Replacement</a></li>
+            <li><a href="/services/brake-repair" class="hover:text-white">Brake Repair</a></li>
+            <li><a href="/services/car-diagnostics" class="hover:text-white">Diagnostics</a></li>
+            <li><a href="/services/car-service" class="hover:text-white">Car Service &amp; Oil Change</a></li>
+            <li><a href="/services/breakdown-assistance" class="hover:text-white">Breakdown Assistance</a></li>
+          </ul>
         </div>
         <div>
-          <h4 class="text-white font-semibold mb-4">Service Area</h4>
-          <p class="text-sm">Southern Suburbs &amp; Peninsula,<br />Cape Town, Western Cape</p>
+          <p class="text-white font-semibold mb-4">Areas</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/areas/fish-hoek" class="hover:text-white">Fish Hoek</a></li>
+            <li><a href="/areas/noordhoek" class="hover:text-white">Noordhoek</a></li>
+            <li><a href="/areas/kommetjie" class="hover:text-white">Kommetjie</a></li>
+            <li><a href="/areas/muizenberg" class="hover:text-white">Muizenberg</a></li>
+            <li><a href="/areas/simons-town" class="hover:text-white">Simon's Town</a></li>
+            <li><a href="/areas/southern-suburbs" class="hover:text-white">Southern Suburbs</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-4">Hours</p>
+          <p class="text-sm">Monday – Saturday<br />7:00 AM – 6:00 PM</p>
+          <p class="text-sm mt-2 text-slate-500">Sunday: Closed</p>
         </div>
       </div>
     </div>
     <div class="border-t border-slate-800 py-5">
-      <p class="text-center text-xs text-slate-600">© 2026 GoodHands Mobile Mechanics · Cape Town</p>
+      <p class="text-center text-xs text-slate-500">© 2026 GoodHands Mobile Mechanics · Cape Town</p>
     </div>
   </footer>
 

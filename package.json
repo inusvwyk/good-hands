@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "build": "tailwindcss -i src/input.css -o css/style.css --minify",
-    "dev": "tailwindcss -i src/input.css -o css/style.css --watch"
+    "dev": "tailwindcss -i src/input.css -o css/style.css --watch",
+    "pages": "node scripts/build-pages.mjs"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.17"

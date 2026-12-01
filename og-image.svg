@@ -30,9 +30,9 @@
   <text x="80" y="436" font-family="Arial Black, Arial, sans-serif" font-size="74" font-weight="900" fill="#4ade80">We Come To You</text>
 
   <!-- Subline -->
-  <text x="80" y="500" font-family="Arial, sans-serif" font-size="26" fill="#64748b">Car repair at your door · From R450 · Southern Suburbs</text>
+  <text x="80" y="500" font-family="Arial, sans-serif" font-size="26" fill="#64748b">Car repair at your door · From R450 · Southern Suburbs &amp; Peninsula</text>
 
   <!-- Phone + URL -->
-  <text x="80" y="566" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#4ade80">069 874 0252</text>
+  <text x="80" y="566" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#4ade80">074 266 8491</text>
   <text x="1120" y="566" font-family="Arial, sans-serif" font-size="22" fill="#334155" text-anchor="end">goodhands.co.za</text>
 </svg>
